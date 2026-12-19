@@ -8,6 +8,7 @@ nthlink
 VPNとプロキシ
 VPNは通信全体を暗号化して、接続元のIPアドレスを隠します。プロキシは特定のアプリやブラウザーの通信を別のサーバー経由にしますが、通常は通信全体を暗号化しません。どちらも接続先から見えるIPアドレスを変えられます。
 VPN
+https://www.nthlink.com/ 
 VPN Gate(https://www.vpngate.net/ja/) 筑波大学による公開 VPN 中継サーバープロジェクト
 OpenVPN
 https://ip8.com/vpngate IP8はVPNGate接続支援やプライバシーチェック機能を提供している。
